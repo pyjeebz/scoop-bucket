@@ -1,0 +1,12 @@
+{
+    "version": "0.1.0",
+    "description": "See what's running on your machine, by project — and kill it by name.",
+    "homepage": "https://github.com/pyjeebz/ports",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/pyjeebz/ports/releases/download/v0.1.0/ports_0.1.0_windows_amd64.zip",
+            "hash": "4d9e7b93067f5bd7e723f8ca6f11f886fb292347fc296b49837f0554c4614218"
+        }
+    },
+    "bin": "ports.exe"
+}
