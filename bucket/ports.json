@@ -1,11 +1,11 @@
 {
-    "version": "0.1.0",
-    "description": "See what's running on your machine, by project — and kill it by name.",
-    "homepage": "https://github.com/pyjeebz/ports",
+    "version": "0.2.0",
+    "description": "Every dev server on your machine, by name.",
+    "homepage": "https://ports.tools",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/pyjeebz/ports/releases/download/v0.1.0/ports_0.1.0_windows_amd64.zip",
-            "hash": "4d9e7b93067f5bd7e723f8ca6f11f886fb292347fc296b49837f0554c4614218"
+            "url": "https://github.com/pyjeebz/ports/releases/download/v0.2.0/ports_0.2.0_windows_amd64.zip",
+            "hash": "5320d2ab3734e465d1c610accd17ffc5dd55f554481699b62501bd49fd3c67ca"
         }
     },
     "bin": "ports.exe"
